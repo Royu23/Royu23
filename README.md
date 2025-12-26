@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi there 👋 I am Royal Thomas
 
+Frontend Developer expertise in React js
 <!--
 **Royu23/Royu23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
