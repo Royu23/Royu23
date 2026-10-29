@@ -1,6 +1,6 @@
 ## Hi there 👋 I am Royal Thomas
 
-Frontend Developer expertise in React js
+Full-Stack Developer | MERN Stack | React.js • Node.js • Express.js • MongoDB | Building scalable web applications 🚀
 <!--
 **Royu23/Royu23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
